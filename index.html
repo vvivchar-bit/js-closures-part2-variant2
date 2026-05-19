@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functional Toolkit | Практична робота 9.2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <header class="header">
+            <div>
+                <p class="label">Практична робота 9.2 · Варіант 2</p>
+                <h1>Functional Toolkit</h1>
+                <p class="subtitle">
+                    Набір функціональних утиліт: curry, compose, pipe, partial, flip, tap та memoize.
+                </p>
+            </div>
+
+            <div class="repo-card">
+                <span>Назва репозиторію</span>
+                <strong>js-closures-part2-variant2</strong>
+            </div>
+        </header>
+
+        <section class="layout">
+            <aside class="panel menu-panel">
+                <h2>Демонстрації</h2>
+
+                <button id="runCurryBtn">01 · Curry</button>
+                <button id="runComposePipeBtn">02 · Compose / Pipe</button>
+                <button id="runPartialBtn">03 · Partial</button>
+                <button id="runFlipBtn">04 · Flip</button>
+                <button id="runTapBtn">05 · Tap</button>
+                <button id="runThisBtn">06 · Робота з this</button>
+                <button id="runMemoBtn">07 · Memoize</button>
+                <button id="runBenchmarkBtn">08 · Benchmark</button>
+                <button id="clearOutputBtn" class="muted">Очистити результат</button>
+            </aside>
+
+            <section class="panel result-panel">
+                <div class="result-header">
+                    <div>
+                        <h2 id="demoTitle">Функціональна лабораторія</h2>
+                        <p>
+                            Натисни кнопку зліва, щоб запустити приклад роботи функціональної утиліти.
+                        </p>
+                    </div>
+                </div>
+
+                <div id="resultBox" class="result-box">
+                    <div class="empty-state">
+                        <strong>Готово до демонстрації</strong>
+                        <span>Тут з’явиться результат виконання curry, pipe, compose, partial, flip, tap та memoize.</span>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="info-grid">
+            <section class="panel">
+                <h2>Порівняння з Ramda / Lodash</h2>
+                <div class="comparison">
+                    <div>
+                        <h3>Ramda / Lodash FP</h3>
+                        <p>Готові бібліотеки з великою кількістю функціональних утиліт.</p>
+                    </div>
+
+                    <div>
+                        <h3>Цей проєкт</h3>
+                        <p>Власна реалізація основних утиліт без зовнішніх бібліотек, щоб показати роботу замикань.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>Що перевіряється</h2>
+                <ul class="check-list">
+                    <li>Каррінг довільної функції</li>
+                    <li>Композиція функцій справа наліво і зліва направо</li>
+                    <li>Часткове застосування аргументів</li>
+                    <li>Зміна порядку аргументів</li>
+                    <li>Side effects у pipeline через tap</li>
+                    <li>Правильна робота з this</li>
+                    <li>Мемоізація та benchmark</li>
+                </ul>
+            </section>
+        </section>
+
+        <section class="panel tests-panel">
+            <div class="tests-header">
+                <div>
+                    <h2>Unit тести</h2>
+                    <p>Перевірка основних функцій Functional Toolkit.</p>
+                </div>
+
+                <button id="runTestsBtn">Запустити тести</button>
+            </div>
+
+            <pre id="testOutput">Натисніть кнопку, щоб запустити unit тести.</pre>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="tests.js"></script>
+</body>
+</html>
